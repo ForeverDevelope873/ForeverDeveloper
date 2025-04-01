@@ -5,11 +5,13 @@ node_modules/
 *.log
 
 # Environment variables
-.env
 
 # MacOS system files
 .DS_Store
 
 # IDE specific files
 .idea/
-.vscode/
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
